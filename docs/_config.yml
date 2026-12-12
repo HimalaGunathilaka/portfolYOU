@@ -5,7 +5,7 @@ description         : >-
                       I am a Computer Science undergratuate from University of Moratuwa.
                       I have passion towards mathematics and graphics. 
                       Therefore I am quite fond with game development and computer vision.
-baseurl             : ""            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
+baseurl             : "/portfolYOU"            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : HimalaGunathilaka/HimalaGunathilaka      # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
 remote_theme        : yousinix/portfolYOU
 open_new_tab        : false                    # Opens external URLs in new tab (works for posts, projects and navbar only)
@@ -26,27 +26,13 @@ nav_exclude:                                            # The following paths ar
 ### Author Info ###
 author:
   name              : Himala Gunathilaka
-  image             : ./cv_profile_pic.jpg
+  image             : /cv_profile_pic.jpg
   behance           : HimalaGunathilaka
-# dribbble          : your_username
   email             : himalagunathilaka@gmail.com
-  facebook          : https://www.facebook.com/p/Himala-Gunathilaka-100084221622080/
-  github            : https://github.com/HimalaGunathilaka
-# gitlab            : your_username
-# instagram         : your_username
-# kaggle            : your_username
-  linkedin          : https://www.linkedin.com/in/himala-gunathilaka-09620731a/
-# medium            : your_username
-# soundcloud        : your_username
-# spotify           : your_username
-# stackoverflow     : your_user_id
-# tumblr            : your_username.tumblr.com
-# twitch            : your_username
-  # twitter           : your_username
-# vimeo             : your_username
-youtube           : https://www.youtube.com/@Himala-l2p
-# keybase           : your_username
-
+  facebook          : p/Himala-Gunathilaka-100084221622080
+  github            : HimalaGunathilaka
+  linkedin          : himala-gunathilaka-09620731a
+  youtube           : "@Himala-l2p"
 
 ### Posts ###
 # permalink: /blog/:title
