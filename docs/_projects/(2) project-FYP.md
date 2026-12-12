@@ -2,7 +2,7 @@
 name: Project Radiance
 tools: [Gaussian Splatting, python, VLA, Computer Vision, Drone]
 image: /portfolYOU/assets/images/p2/05-ui.png
-description: Training visuomotor policies within Gaussians Splats
+description: Training visuomotor policies with Gaussian splats
 screenshots:
   - src: /assets/images/p2/01-gtn_render.png
     alt: GSplat of GTN lab
@@ -16,8 +16,8 @@ screenshots:
     alt: The UI developed for FIGS
 ---
 
-## Project Radiance 
-In here we are exploring how to use a 3D-Gaussian Splat to train a neural network. The trained NN will be deployed on a drone where it should be able to autonomously fly around the environment completing a given goal. For this project we are exploring ways to improve the training process as well as to improve the NN architecture.
-One of our vision is to find a method to give runtime goals to the drone.
+## Project Radiance
+We are exploring how to use 3D Gaussian splatting to train a neural network. The trained neural network will be deployed on a drone that should autonomously fly around the environment and complete a given goal. For this project, we are exploring ways to improve the training process and the neural network architecture.
+One of our goals is to find a method for assigning runtime goals to the drone.
 
 {% include gallery.html images=page.screenshots %}

@@ -1,8 +1,8 @@
 ---
-name: Game of life on FPGA 
+name: Game of Life on FPGA
 tools: [VHDL, Vivado, Basys3]
 image: /portfolYOU/assets/images/p1/01-all_stuff.png
-description: A 'Conway Game of Life' implemented on a FPGA additional player mechanics.
+description: An implementation of Conway's Game of Life on an FPGA with additional player mechanics.
 screenshots:
 - src: /assets/images/p1/01-all_stuff.png
   alt: Project overview
@@ -10,8 +10,8 @@ screenshots:
   alt: Project team
 ---
 
-## Conway game of life on FPGA
-This project is a semester project where we were assinged to find a use for FPGAs. Our project theme was to build a simple game using "Conway Game of Life".
+## Conway's Game of Life on FPGA
+This semester project required us to find a practical use for FPGAs. Our project theme was to build a simple game using Conway's Game of Life.
 
 {% include gallery.html images=page.screenshots %}
 

@@ -1,17 +1,9 @@
-- title: Student, Harvard CS
-  from: 2014
+- title: Student at Wayamba Royal College
+  from: 2013
   to: 2018
-  description: Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-               sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-               Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-               nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-               reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+  description: Studied for the G.C.E. Ordinary Level and Advanced Level examinations.
 
-- title: Software Engineer, Google, UK
-  from: 2018
+- title: Student at the University of Moratuwa
+  from: 2022
   to: present
-  description: Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-               sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-               Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-               nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-               reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+  description: Currently pursuing an Integrated Computer Engineering degree in the Department of Computer Science and Engineering.
