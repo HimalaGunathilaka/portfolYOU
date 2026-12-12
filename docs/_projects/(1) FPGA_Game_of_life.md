@@ -1,7 +1,7 @@
 ---
 name: Game of life on FPGA 
 tools: [VHDL, Vivado, Basys3]
-image: /assets/images/p1/01-all_stuff.png
+image: /portfolYOU/assets/images/p1/01-all_stuff.png
 description: A 'Conway Game of Life' implemented on a FPGA additional player mechanics.
 screenshots:
 - src: /assets/images/p1/01-all_stuff.png
