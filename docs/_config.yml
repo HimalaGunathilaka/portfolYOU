@@ -21,16 +21,17 @@ nav_exclude:                                            # The following paths ar
   - pages/tags.html
   - pages/404.html
   - pages/index.md
+  - pages/blog.html
 
 
 ### Author Info ###
 author:
   name              : Himala Gunathilaka
   image             : /portfolYOU/cv_profile_pic.jpg
-  behance           : HimalaGunathilaka
   email             : himalagunathilaka@gmail.com
   facebook          : p/Himala-Gunathilaka-100084221622080
   github            : HimalaGunathilaka
+  itchio            : himalagunathilaka.itch.io
   linkedin          : himala-gunathilaka-09620731a
   youtube           : "@Himala-l2p"
 
