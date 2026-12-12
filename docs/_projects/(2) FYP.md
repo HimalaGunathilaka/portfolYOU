@@ -1,7 +1,7 @@
 ---
 name: Project Radiance
 tools: [Gaussian Splatting, python, VLA, Computer Vision, Drone]
-image: portfolYOU/assets/images/p2/05-ui.png
+image: /portfolYOU/assets/images/p2/05-ui.png
 description: Training visuomotor policies within Gaussians Splats
 screenshots:
   - src: /assets/images/p2/01-gtn_render.png
